@@ -1,0 +1,198 @@
+/* Custom small styles to complement Tailwind */
+:root{
+  --accent: #4f46e5;
+}
+
+/* Reserve space for the fixed navbar so anchor targets aren't hidden */
+:root{
+  --nav-height: 84px; /* default desktop nav height */
+}
+
+@media (max-width: 880px){
+  :root{ --nav-height: 72px; }
+}
+
+/* Use scroll-padding to make native scrollIntoView and anchor links land below the fixed nav */
+html{ scroll-padding-top: var(--nav-height); scroll-behavior: smooth; }
+
+/* Extra safety: ensure elements that are common anchor targets leave space when jumped to */
+section[id], .anchor-target { scroll-margin-top: calc(var(--nav-height) + 12px); }
+
+/* small card image scale hover */
+.card img{
+  transition: transform .4s ease;
+}
+.card:hover img{
+  transform: scale(1.05);
+}
+
+/* Ensure overlay sits above the image but under the card text when needed */
+.card > .absolute {
+  z-index: 20;
+}
+
+/* Keep the image rounded and contained when scaling */
+.card .h-40 img{ border-radius: 0.75rem; }
+
+/* Small screen: make overlay less intrusive */
+@media (max-width: 640px){
+  .card .absolute{ background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.12)); }
+}
+
+/* phrase under each model card */
+.model-phrase{ min-height: 2.2rem; color: #374151; }
+
+/* modal title styling */
+#modal-title{ color: #ffffff; }
+#modal-caption{ color: rgba(255,255,255,0.9); }
+
+/* Benefits cards */
+.benefit-card{ transform: translateY(16px); opacity: 0; }
+.benefit-card.revealed{ transform: translateY(0); opacity: 1; transition: transform .42s cubic-bezier(.2,.9,.2,1), opacity .42s ease; }
+.benefit-card h4{ color: #0f172a; }
+.benefit-card ul li{ line-height:1.4 }
+
+/* Accessible focus for cards */
+.benefit-card:focus{ outline: none; box-shadow: 0 6px 18px rgba(15,23,42,0.12); transform: translateY(-4px); }
+
+/* Small tweaks for grid spacing on mobile */
+@media (max-width: 768px){
+  .benefit-card{ transform:none; opacity:1; }
+}
+
+/* HERO styles */
+.hero-image-wrap{ transition: transform .6s cubic-bezier(.2,.9,.2,1), box-shadow .3s ease; will-change: transform; }
+.hero-image-wrap:hover{ transform: translateY(-6px) scale(1.025); }
+
+.hero-mini-card{ transform: translateY(-14px); transition: transform .36s cubic-bezier(.2,.9,.2,1), box-shadow .28s ease; }
+.hero-image-wrap:hover + .hero-mini-card{ transform: translateY(-20px); box-shadow: 0 18px 40px rgba(12, 17, 23, 0.12); }
+
+/* Large headline tweak */
+h1{ letter-spacing: -0.01em; }
+
+/* ensure hero image looks crisp on retina */
+.hero-image-wrap img{ display:block; width:100%; height:auto; }
+
+/* mobile adjustments */
+@media (max-width: 880px){
+  .hero-image-wrap img{ height:320px; object-position:center top; }
+}
+
+@media (max-width: 540px){
+  .hero-mini-card{ left: 1rem !important; right: 1rem !important; width: auto !important; }
+}
+
+/* soft floating animation for hero image */
+.hero-float{ animation: floaty 6s ease-in-out infinite; }
+@keyframes floaty{
+  0%{ transform: translateY(0) }
+  50%{ transform: translateY(-6px) }
+  100%{ transform: translateY(0) }
+}
+
+/* Tipologías */
+#tipologia-grid div{ border-radius: 0.75rem; overflow: hidden; }
+#tipologia-grid img{ display:block; width:100%; height:100%; object-fit:cover; }
+#tipologia-grid div:hover{ transform: translateY(-4px); box-shadow: 0 18px 40px rgba(0,0,0,0.08); }
+#tipologia-grid div > div{ background: rgba(255,255,255,0.9); }
+
+/* Featured strip removed — tipologias uses a full grid now */
+
+/* Animated icons and hover micro-interactions */
+.benefit-icon{ transition: transform .36s cubic-bezier(.2,.9,.2,1), stroke .28s ease; transform-origin: center; }
+.benefit-card:hover .benefit-icon, .benefit-card:focus .benefit-icon{ transform: translateY(-6px) scale(1.12); }
+
+.benefit-card:hover{ transform: translateY(-6px); }
+
+/* small emphasis on CTA */
+.benefit-card a { transition: transform .18s ease, box-shadow .18s ease; }
+.benefit-card a:hover{ transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+
+/* Modal styles for large image preview */
+#image-modal{ display: none; }
+#image-modal.show{ display: flex; }
+
+#image-modal .rounded-xl img{ max-height: calc(100vh - 160px); width: 100%; }
+.video-card video{ display:block; width:100%; height:100%; object-fit:cover; }
+.video-card{ transition: transform .24s ease, box-shadow .24s ease; background: #fff; border: 1px solid #e5e7eb; }
+.video-card:hover{ transform: translateY(-8px); box-shadow: 0 12px 32px rgba(2,6,23,0.1); border-color: #d1d5db; }
+.video-card .p-4{ padding: 1rem; }
+
+/* improved video card layout */
+.video-wrap{ position: relative; display:block; width:100%; overflow:hidden; background: #000; }
+.video-wrap video{ aspect-ratio: 16/9; height: auto; display:block; }
+.video-overlay{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity .2s ease; pointer-events:none; }
+.video-card:hover .video-overlay{ opacity:1; pointer-events:auto; }
+.video-card.playing .video-overlay{ opacity:0.06; pointer-events:auto; }
+.video-card h4{ font-size: 1.05rem; color: #111827; margin-top: 0; margin-bottom: 0.25rem; line-height: 1.3; }
+.video-card p{ font-size: 0.95rem; color: #6b7280; margin: 0; line-height: 1.4; }
+
+@media (min-width: 1024px){
+  #videos-grid{ grid-template-columns: repeat(4, minmax(0,1fr)); }
+}
+
+/* when playing, lower overlay visibility so controls are visible */
+.video-card.playing .video-overlay{ opacity:0.06; }
+
+/* fullscreen close button */
+#video-fs-close{
+  position:fixed;
+  top:18px;
+  right:18px;
+  z-index:1000000;
+  width:44px;
+  height:44px;
+  border-radius:999px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+  border:0;
+  cursor:pointer;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.5);
+}
+#video-fs-close:hover{ background: rgba(0,0,0,0.8); }
+
+@media (max-width:640px){
+  #video-fs-close{ top:12px; right:12px; width:40px; height:40px; font-size:18px; }
+}
+
+/* On touch devices (no hover) make hover-dependent overlays visible and disable hover transforms */
+@media (hover: none) {
+  .hero-image-wrap:hover, .benefit-card:hover, .video-card:hover, .card:hover { transform: none !important; }
+  .hero-image-wrap:hover + .hero-mini-card { transform: translateY(-14px) !important; }
+  .video-card .video-overlay { opacity: 1 !important; pointer-events: auto !important; }
+}
+
+
+/* Spinner in modal */
+.loader{ border-top-color: rgba(255,255,255,0.95); border-right-color: rgba(255,255,255,0.2); border-bottom-color: rgba(255,255,255,0.15); }
+#modal-spinner{ display: none; }
+#modal-spinner.visible{ display: flex; }
+
+/* Small devices: modal fills screen */
+@media (max-width: 640px){
+  #image-modal .rounded-xl img{ height: calc(100vh - 110px); object-fit: cover; }
+  #modal-close{ right: 12px; top: 12px; }
+}
+
+/* Add a subtle appear animation */
+.modal-fade-enter{ opacity: 0; transform: translateY(6px); }
+.modal-fade-enter.modal-fade-active{ opacity: 1; transform: translateY(0); transition: all .22s ease; }
+
+/* subtle utility helpers */
+.translate-y-6{ transform: translateY(1.5rem); }
+.translate-y-0{ transform: translateY(0); }
+.opacity-0{ opacity: 0; }
+.opacity-100{ opacity: 1; }
+
+/* responsive media tweaks (very small devices) */
+@media (max-width: 420px){
+  .h-20{ height: 56px; }
+}
+
+/* make the forms look consistent in old browsers */
+input, textarea, button{ font-family: inherit; }
+ 

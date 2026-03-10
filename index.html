@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casas Prefabricadas | Construcción Moderna</title>
+
+  <!-- Tailwind CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Local stylesheet for small custom rules -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="text/javascript" src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+<script type="text/javascript">
+  emailjs.init('TU_USER_ID'); // reemplaza con tu User ID de EmailJS
+</script>
+
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<nav class="backdrop-blur-xl bg-white/80 shadow-lg shadow-indigo-200/40 fixed w-full top-0 left-0 z-50 border-b border-white/50">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2 sm:py-3 flex justify-between items-center">
+
+    <!-- LOGO -->
+    <div class="flex items-center bg-white rounded-xl p-1.5 sm:p-2 shadow-md ring-1 ring-indigo-200/50">
+      <img 
+        src="fotos/logo.png"
+        alt="MetroHogar Logo"
+        class="h-10 sm:h-14 md:h-20 w-auto object-contain"
+      />
+    </div>
+
+    <!-- MENU -->
+    <div class="relative inline-block group">
+      <button class="text-base sm:text-lg font-semibold text-gray-800 hover:text-indigo-600 transition flex items-center gap-1">
+        Información
+        <svg class="w-5 h-5 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M6 9l6 6 6-6"></path>
+        </svg>
+      </button>
+
+      <!-- MEGA MENU -->
+      <div
+        class="absolute top-[5rem] sm:top-[6rem] right-0 w-[92vw] sm:w-[490px] bg-white rounded-2xl shadow-2xl border border-indigo-100 opacity-0 invisible
+               group-hover:opacity-100 group-hover:visible transition-all duration-300
+               p-4 sm:p-6 grid grid-cols-1 gap-6 backdrop-blur-xl z-50">
+
+        <!-- CALIDAD & MATERIALES -->
+        <div class="flex gap-3 items-start">
+          <div class="text-indigo-600 shrink-0">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 2l4 7h7l-5.5 4.5L19 21l-7-4-7 4 1.5-7.5L2 9h7z"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-indigo-700 font-bold mb-1">Calidad & Materiales</h4>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Estructuras reforzadas, aislación térmica premium y materiales certificados para máxima durabilidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- PROCESO DE CONSTRUCCIÓN -->
+        <div class="flex gap-3 items-start">
+          <div class="text-indigo-600 shrink-0">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-indigo-700 font-bold mb-1">Proceso de Construcción</h4>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Un proceso estandarizado que permite entregar viviendas entre 15 y 45 días.
+            </p>
+          </div>
+        </div>
+
+        <!-- MODELOS DISPONIBLES -->
+        <div class="flex gap-3 items-start">
+          <div class="text-indigo-600 shrink-0">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M3 3h18v18H3z"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-indigo-700 font-bold mb-1">Modelos Disponibles</h4>
+            <ul class="text-gray-600 text-sm leading-relaxed list-disc ml-5">
+              <li>Casas compactas (1 dormitorio)</li>
+              <li>Familiares 42–60 m²</li>
+              <li>Modelos premium con galería</li>
+              <li>Diseños a medida</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GARANTÍA & SOPORTE -->
+        <div class="flex gap-3 items-start">
+          <div class="text-indigo-600 shrink-0">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6l3 3"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-indigo-700 font-bold mb-1">Garantía & Soporte</h4>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Incluimos garantía estructural, asistencia posventa y acompañamiento técnico permanente.
+            </p>
+          </div>
+        </div>
+
+        <!-- COBERTURA NACIONAL -->
+        <div class="flex gap-3 items-start">
+          <div class="text-indigo-600 shrink-0">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-indigo-700 font-bold mb-1">Cobertura Nacional</h4>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Instalamos viviendas en todo el país gracias a nuestra red logística y montajistas certificados.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+
+<!-- HERO -->
+<section class="pt-28 pb-24 bg-gradient-to-b from-white to-indigo-50/10">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-8 items-center">
+
+    <!-- Text -->
+    <div class="md:col-span-6 lg:col-span-5 space-y-6">
+      <p class="inline-flex items-center gap-3 text-sm text-indigo-600 font-semibold uppercase tracking-wide">
+        <span class="rounded-full w-2 h-2 bg-indigo-600 inline-block"></span>
+        Casas Prefabricadas • Modulares
+      </p>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+        Vive en una casa moderna, <span class="text-indigo-600">lista para mudarte</span>
+      </h1>
+
+      <p class="text-lg text-gray-700 max-w-xl">
+        Diseños eficientes, buenas terminaciones y entrega rápida — personalizá tu proyecto con planes y materiales pensados para máxima durabilidad y confort.
+      </p>
+
+      <div class="flex flex-wrap gap-3 items-center mt-4">
+        <a href="https://wa.me/543513580860" class="inline-flex items-center gap-3 bg-indigo-600 text-white px-5 py-3 rounded-full shadow-lg hover:bg-indigo-700 transition">Solicitar presupuesto</a>
+        <a href="#modelos" class="inline-flex items-center gap-2 text-indigo-700 px-4 py-3 rounded-full border border-indigo-100 hover:bg-indigo-50 transition">Ver modelos</a>
+      </div>
+
+      <div class="mt-6 flex items-center gap-6 text-sm text-gray-600">
+        <div class="flex items-center gap-2">
+          <img src="fotos/logo.png" onerror="this.src='https://via.placeholder.com/38x38'" alt="logo"
+            class="h-6 sm:h-8 w-8 object-contain rounded"/>
+          <div>
+            <div class="font-semibold text-gray-800">20+ Años</div>
+            <div class="text-xs text-gray-500">Construyendo hogares confiables</div>
+          </div>
+        </div>
+
+        <div class="hidden sm:flex items-center gap-2 text-xs text-gray-500">
+          <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" stroke-width="2"
+               viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg>
+          <span>Garantía estructural incluida</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="md:col-span-6 lg:col-span-7 relative flex justify-center md:justify-end">
+      <div class="relative max-w-lg w-full">
+        
+        <!-- Suave halo detrás de la imagen -->
+        <div class="absolute -inset-5 bg-gradient-to-r from-indigo-300/40 via-transparent to-purple-200/30 rounded-3xl blur-3xl z-0"></div>
+
+        <!-- Imagen principal con overlay -->
+        <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl ring-1 ring-indigo-200/40 hero-image-wrap">
+          <img 
+            src="fotos/img0.jpg"
+            alt="Casa prefabricada moderna"
+            class="w-full h-[260px] sm:h-[320px] md:h-[420px] object-cover transition-transform duration-700 hover:scale-[1.03]"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+        </div>
+
+        <!-- Mini card -->
+        <div class="absolute left-4 bottom-6 bg-white/90 backdrop-blur-md rounded-xl p-3 shadow-lg border border-gray-100 w-72 md:w-80 transform -translate-y-4 hero-mini-card">
+          <div class="flex items-center gap-3">
+            <div class="rounded-md bg-indigo-100 text-indigo-700 p-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6"
+                   viewBox="0 0 24 24"><path d="M3 8h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"></path></svg>
+            </div>
+            <div>
+              <p class="text-sm text-gray-800 font-semibold">Modelo Estándar</p>
+              <p class="text-xs text-gray-500">2 habitaciones • 1 baño • 58 m²</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="sobre-metrohogar" class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- HEADER -->
+    <div class="text-center mb-20">
+      <h2 class="text-4xl font-extrabold text-gray-900 tracking-tight">MetroHogar</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto mt-4 text-lg">
+        Diseño, producción y montaje de viviendas industrializadas de alta calidad,
+        creadas para quienes buscan rapidez, seguridad y accesibilidad para alcanzar su casa propia.
+      </p>
+    </div>
+
+    <!-- QUIENES SOMOS -->
+    <div class="bg-white rounded-3xl shadow-lg p-10 mb-24 border border-gray-100">
+      <div class="space-y-6 text-gray-700 text-lg leading-relaxed">
+        <p>
+          Nos destacamos por un sistema de trabajo ágil, materiales de primera línea
+          y un acompañamiento integral desde el primer contacto hasta la postventa.
+        </p>
+
+        <p>
+          Estamos ubicados en <span class="font-semibold text-indigo-700">Córdoba Capital</span>,
+          con logística para entregar viviendas en cualquier punto del país.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10 mt-14">
+
+        <!-- MISION -->
+        <div class="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <div class="mb-3">
+            <span class="text-indigo-600 text-3xl">🎯</span>
+          </div>
+          <h3 class="font-bold text-xl mb-2 text-gray-800">Misión</h3>
+          <p class="text-gray-600">
+            Brindar soluciones habitacionales modernas, accesibles y de calidad
+            con procesos eficientes y acompañamiento profesional.
+          </p>
+        </div>
+
+        <!-- VISION -->
+        <div class="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <div class="mb-3">
+            <span class="text-indigo-600 text-3xl">🚀</span>
+          </div>
+          <h3 class="font-bold text-xl mb-2 text-gray-800">Visión</h3>
+          <p class="text-gray-600">
+            Ser líderes en construcción prefabricada e industrializada en Argentina,
+            reconocidos por innovación y excelencia.
+          </p>
+        </div>
+
+        <!-- VALORES -->
+        <div class="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <div class="mb-3">
+            <span class="text-indigo-600 text-3xl">💎</span>
+          </div>
+          <h3 class="font-bold text-xl mb-2 text-gray-800">Valores</h3>
+          <ul class="text-gray-600 space-y-1">
+            <li>✔ Compromiso</li>
+            <li>✔ Transparencia</li>
+            <li>✔ Calidad</li>
+            <li>✔ Responsabilidad</li>
+            <li>✔ Innovación</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  
+
+  </div>
+</section>
+
+
+
+
+
+
+  <!-- MODELOS -->
+  <section id="modelos" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h3 class="text-3xl font-bold mb-6 text-center text-gray-800">Modelos Disponibles</h3>
+
+      <div id="galeria" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"></div>
+
+      <h3 id="tipologias-title" class="text-2xl font-semibold mt-10 mb-3 text-center text-gray-800">Tipologías / Planos</h3>
+      <p class="text-center text-gray-600 mb-6 max-w-3xl mx-auto">Haz click en la miniatura para verla en grande y descargarla.</p>
+
+      <div id="tipologia-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-8"></div>
+
+    </div>
+  </section>
+
+
+<!-- TIPOS DE CONSTRUCCIÓN -->
+<section class="py-20 bg-gradient-to-b from-white to-indigo-50" id="tipos-construccion">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Tipos de Construcción</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        Diferentes sistemas constructivos que se adaptan a tus necesidades, presupuesto y estilo de vida.
+      </p>
+    </div>
+
+    <!-- Grid de imágenes -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- ITEM 1 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal1')">
+        <img src="fotos/img21.jpg" alt="Construcción modular"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Construcción Modular</h3>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal2')">
+        <img src="fotos/img22.jpg" alt="Steel Frame"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Steel Frame</h3>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal3')">
+        <img src="fotos/img23.jpg" alt="Construcción en seco"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Construcción en Seco</h3>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal4')">
+        <img src="fotos/img24.jpg" alt="Tradicional"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Tradicional</h3>
+      </div>
+
+      <!-- ITEM 5 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal5')">
+        <img src="fotos/img25.jpg" alt="Mixta"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Mixta</h3>
+      </div>
+
+      <!-- ITEM 6 -->
+      <div class="group relative rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 cursor-pointer"
+           onclick="abrirModal('modal6')">
+        <img src="fotos/img26.jpg" alt="Sustentable"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Sustentable</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODALES -->
+<div id="modal1" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal1')">&times;</button>
+    <img src="fotos/img21.jpg" alt="Construcción Modular" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Construcción Modular</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Sistema prefabricado que combina rapidez, precisión y eficiencia. Ideal para viviendas modernas con excelente aislamiento térmico y acústico.
+    </p>
+  </div>
+</div>
+
+<div id="modal2" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal2')">&times;</button>
+    <img src="fotos/img22.jpg" alt="Steel Frame" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Steel Frame</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Estructura de acero galvanizado liviano que garantiza durabilidad, precisión y rapidez. Resistente a la humedad, fuego y movimientos sísmicos.
+    </p>
+  </div>
+</div>
+
+<div id="modal3" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal3')">&times;</button>
+    <img src="fotos/img23.jpg" alt="Construcción en seco" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Construcción en Seco</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Sistema basado en paneles y estructuras livianas. No utiliza agua en obra, lo que reduce los tiempos y costos de construcción.
+    </p>
+  </div>
+</div>
+
+<div id="modal4" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal4')">&times;</button>
+    <img src="fotos/img24.jpg" alt="Tradicional" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Construcción Tradicional</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Método clásico con materiales convencionales como ladrillo y cemento, ideal para quienes buscan una vivienda sólida y duradera.
+    </p>
+  </div>
+</div>
+
+<div id="modal5" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal5')">&times;</button>
+    <img src="fotos/img25.jpg" alt="Mixta" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Construcción Mixta</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Combina materiales tradicionales y sistemas modernos, logrando un equilibrio entre solidez, estética y eficiencia energética.
+    </p>
+  </div>
+</div>
+
+<div id="modal6" class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl p-6 max-w-2xl w-full relative">
+    <button class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-3xl leading-none" onclick="cerrarModal('modal6')">&times;</button>
+    <img src="fotos/img26.jpg" alt="Sustentable" class="rounded-xl mb-4 w-full h-64 object-cover">
+    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Construcción Sustentable</h3>
+    <p class="text-gray-700 leading-relaxed">
+      Diseños que priorizan el ahorro energético y materiales ecológicos. Ideal para quienes buscan un hogar eficiente y amigable con el medio ambiente.
+    </p>
+  </div>
+</div>
+
+
+
+
+
+ <!-- NUESTRA FÁBRICA (VIDEOS) -->
+<section id="fabrica" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h3 class="text-4xl font-bold text-gray-900 mb-3">Nuestra Fábrica</h3>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+        Descubre nuestro proceso de fabricación.
+      </p>
+    </div>
+
+    <div id="videos-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+      <!-- VIDEO 1 -->
+      <article class="video-card rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="video-wrap relative">
+          <video data-src="videos/VID-20251115-WA0004.mp4"
+                 controls
+                 playsinline
+                 crossorigin="anonymous"
+                 class="w-full bg-black object-cover"
+                 preload="none"
+                 poster="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='720' viewBox='0 0 1280 720'><rect width='1280' height='720' fill='%230b1220'/><circle cx='640' cy='360' r='80' fill='%23000000' fill-opacity='0.35'/><path d='M600 320 L760 360 L600 400 Z' fill='%23ffffff'/></svg>">
+          </video>
+
+          <div class="video-overlay absolute inset-0 flex items-center justify-center cursor-pointer">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.45)" />
+              <path d="M10 8l6 4-6 4V8z" fill="#fff" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="p-4">
+          <h4 class="font-semibold text-gray-800">Planta en acción</h4>
+          <p class="text-sm text-gray-500">Proceso de ensamblaje y control de calidad.</p>
+        </div>
+      </article>
+
+      <!-- VIDEO 2 -->
+      <article class="video-card rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="video-wrap relative">
+          <video data-src="videos/VID-20251117-WA0001.mp4"
+                 controls
+                 playsinline
+                 crossorigin="anonymous"
+                 class="w-full bg-black object-cover"
+                 preload="none"
+                 poster="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='720' viewBox='0 0 1280 720'><rect width='1280' height='720' fill='%230b1220'/><circle cx='640' cy='360' r='80' fill='%23000000' fill-opacity='0.35'/><path d='M600 320 L760 360 L600 400 Z' fill='%23ffffff'/></svg>">
+          </video>
+
+          <div class="video-overlay absolute inset-0 flex items-center justify-center cursor-pointer">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.45)" />
+              <path d="M10 8l6 4-6 4V8z" fill="#fff" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="p-4">
+          <h4 class="font-semibold text-gray-800">Montaje en obra</h4>
+          <p class="text-sm text-gray-500">Etapas del montaje y logística.</p>
+        </div>
+      </article>
+
+      <!-- VIDEO 3 -->
+      <article class="video-card rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="video-wrap relative">
+          <video data-src="videos/VID-20251118-WA0001.mp4"
+                 controls
+                 playsinline
+                 crossorigin="anonymous"
+                 class="w-full bg-black object-cover"
+                 preload="none"
+                 poster="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='720' viewBox='0 0 1280 720'><rect width='1280' height='720' fill='%230b1220'/><circle cx='640' cy='360' r='80' fill='%23000000' fill-opacity='0.35'/><path d='M600 320 L760 360 L600 400 Z' fill='%23ffffff'/></svg>">
+          </video>
+
+          <div class="video-overlay absolute inset-0 flex items-center justify-center cursor-pointer">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.45)" />
+              <path d="M10 8l6 4-6 4V8z" fill="#fff" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="p-4">
+          <h4 class="font-semibold text-gray-800">Inspección final</h4>
+          <p class="text-sm text-gray-500">Revisión antes de entrega.</p>
+        </div>
+      </article>
+
+      <!-- VIDEO 4 -->
+      <article class="video-card rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="video-wrap relative">
+          <video data-src="videos/VID-20251118-WA0002.mp4"
+                 controls
+                 playsinline
+                 crossorigin="anonymous"
+                 class="w-full bg-black object-cover"
+                 preload="none"
+                 poster="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='720' viewBox='0 0 1280 720'><rect width='1280' height='720' fill='%230b1220'/><circle cx='640' cy='360' r='80' fill='%23000000' fill-opacity='0.35'/><path d='M600 320 L760 360 L600 400 Z' fill='%23ffffff'/></svg>">
+          </video>
+
+          <div class="video-overlay absolute inset-0 flex items-center justify-center cursor-pointer">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.45)" />
+              <path d="M10 8l6 4-6 4V8z" fill="#fff" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="p-4">
+          <h4 class="font-semibold text-gray-800">Transporte y logística</h4>
+          <p class="text-sm text-gray-500">Embalaje y transporte de módulos.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section> 
+
+  <!-- ÁREAS DE TRABAJO -->
+    <div class="mb-24">
+      <h3 class="text-3xl font-bold text-gray-900 mb-10 text-center">Áreas de Trabajo</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+        <!-- ITEM -->
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Área Comercial</h4>
+          <p class="text-gray-600">Asesoramiento, planes, financiación y seguimiento desde el primer contacto.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Área Técnica</h4>
+          <p class="text-gray-600">Planos, ingeniería, cálculos estructurales y mejora continua.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Área de Producción</h4>
+          <p class="text-gray-600">Paneles, estructuras y componentes con procesos estandarizados.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Logística y Transporte</h4>
+          <p class="text-gray-600">Envío de módulos a todo el país optimizando rutas y tiempos.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Montaje</h4>
+          <p class="text-gray-600">Cuadrillas especializadas para armado e instalación en obra.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Control y Calidad</h4>
+          <p class="text-gray-600">Revisión completa de materiales, ensamblado, transporte y entrega.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Área Administrativa</h4>
+          <p class="text-gray-600">Documentación, contratos y facturación con procesos claros.</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl shadow hover:shadow-lg transition border border-gray-100">
+          <h4 class="font-semibold text-indigo-700 mb-2">Postventa</h4>
+          <p class="text-gray-600">Acompañamiento, asistencia técnica y respuestas rápidas.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FORMAS DE COMPRA -->
+    <div>
+      <h3 class="text-3xl font-bold text-gray-900 mb-10 text-center">Formas de Compra</h3>
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div class="p-8 bg-white rounded-2xl shadow hover:shadow-xl transition border border-gray-100">
+          <span class="text-4xl mb-4 block text-indigo-600">💳</span>
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Sistema Financiado</h4>
+          <p class="text-gray-600">Cuotas fijas en pesos y entrega programada.</p>
+        </div>
+
+        <div class="p-8 bg-white rounded-2xl shadow hover:shadow-xl transition border border-gray-100">
+          <span class="text-4xl mb-4 block text-indigo-600">💰</span>
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Compra de Contado</h4>
+          <p class="text-gray-600">Mejor precio del mercado y entrega prioritaria.</p>
+        </div>
+
+        <div class="p-8 bg-white rounded-2xl shadow hover:shadow-xl transition border border-gray-100">
+          <span class="text-4xl mb-4 block text-indigo-600">🏁</span>
+          <h4 class="font-semibold text-xl text-gray-800 mb-2">Sistema Contraentrega</h4>
+          <p class="text-gray-600">Pagás una parte inicial y el resto al momento de entrega.</p>
+        </div>
+
+      </div>
+    </div>
+
+<!-- TESTIMONIOS -->
+<section class="py-20 bg-gradient-to-b from-indigo-50 to-white" id="testimonios">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Lo que dicen nuestros clientes</h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        La confianza y satisfacción de nuestros clientes es nuestro mejor respaldo.
+      </p>
+    </div>
+
+    <!-- Grid de testimonios -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Testimonio 1 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Muy buena atención desde el primer día. Me entregaron la casa de 42 m² en tiempo y forma. Quedó hermosa.”</p>
+        <p class="font-semibold text-indigo-700">Marcelo Álvarez</p>
+        <p class="text-gray-500 text-sm">Buenos Aires</p>
+      </div>
+
+      <!-- Testimonio 2 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Todo el proceso fue claro, desde los planos hasta la financiación. Excelente equipo.”</p>
+        <p class="font-semibold text-indigo-700">Laura Benítez</p>
+        <p class="text-gray-500 text-sm">Santa Fe</p>
+      </div>
+
+      <!-- Testimonio 3 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“La vivienda mixta que compré quedó espectacular. Buenas terminaciones y materiales.”</p>
+        <p class="font-semibold text-indigo-700">Sebastián Roldán</p>
+        <p class="text-gray-500 text-sm">Mendoza</p>
+      </div>
+
+      <!-- Testimonio 4 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Encargamos una cabaña de 52 m². Nos sorprendió la prolijidad del montaje. Recomendados.”</p>
+        <p class="font-semibold text-indigo-700">Natalia Quiroga</p>
+        <p class="text-gray-500 text-sm">Neuquén</p>
+      </div>
+
+      <!-- Testimonio 5 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Hicieron un plano personalizado porque necesitaba un ambiente más. Excelente predisposición.”</p>
+        <p class="font-semibold text-indigo-700">Diego Funes</p>
+        <p class="text-gray-500 text-sm">Salta</p>
+      </div>
+
+      <!-- Testimonio 6 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Compré el modelo de 30 m² para mi mamá. Muy buena relación precio-calidad.”</p>
+        <p class="font-semibold text-indigo-700">Mariela Córdoba</p>
+        <p class="text-gray-500 text-sm">Entre Ríos</p>
+      </div>
+
+      <!-- Testimonio 7 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“La casa llegó en fecha y el transporte impecable. Todo bien coordinado.”</p>
+        <p class="font-semibold text-indigo-700">Ricardo Farías</p>
+        <p class="text-gray-500 text-sm">San Luis</p>
+      </div>
+
+      <!-- Testimonio 8 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“El sistema de financiación me ayudó un montón. Ya estamos viviendo en la casa de 59 m².”</p>
+        <p class="font-semibold text-indigo-700">Gisella Acosta</p>
+        <p class="text-gray-500 text-sm">La Rioja</p>
+      </div>
+
+      <!-- Testimonio 9 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Muy responsables. Me mantuvieron al tanto de cada etapa hasta la entrega.”</p>
+        <p class="font-semibold text-indigo-700">Hernán Sosa</p>
+        <p class="text-gray-500 text-sm">Río Negro</p>
+      </div>
+
+      <!-- Testimonio 10 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Los planos estándar están muy bien pensados, y encima me ajustaron un par de detalles sin problema.”</p>
+        <p class="font-semibold text-indigo-700">Rocío Medina</p>
+        <p class="text-gray-500 text-sm">Tucumán</p>
+      </div>
+
+      <!-- Testimonio 11 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“La casa de 70 m² quedó mejor de lo que esperábamos. Muchísima luz y buena circulación.”</p>
+        <p class="font-semibold text-indigo-700">Fernando Maidana</p>
+        <p class="text-gray-500 text-sm">San Juan</p>
+      </div>
+
+      <!-- Testimonio 12 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Post venta excelente, me ayudaron con un detalle en un cableado. Atentos siempre.”</p>
+        <p class="font-semibold text-indigo-700">Julieta Pereyra</p>
+        <p class="text-gray-500 text-sm">Misiones</p>
+      </div>
+
+      <!-- Testimonio 13 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Me orientaron muy bien con el modelo de dos plantas tipo dúplex. Muy serios.”</p>
+        <p class="font-semibold text-indigo-700">Pablo Montenegro</p>
+        <p class="text-gray-500 text-sm">Chaco</p>
+      </div>
+
+      <!-- Testimonio 14 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“La construcción prefabricada salió bárbara, rápida y firme. Muy satisfechos.”</p>
+        <p class="font-semibold text-indigo-700">Silvana Torres</p>
+        <p class="text-gray-500 text-sm">Catamarca</p>
+      </div>
+
+      <!-- Testimonio 15 -->
+      <div class="bg-white rounded-3xl shadow-md p-6 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-2">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-700 italic mb-4">“Desde el área comercial hasta el montaje, todo muy profesional. Gracias Metrohogar.”</p>
+        <p class="font-semibold text-indigo-700">Alejandro Giménez</p>
+        <p class="text-gray-500 text-sm">Santiago del Estero</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-10">Trabaja con nosotros</h3>
+
+      <form id="jobForm" name="jobForm" novalidate class="bg-gray-50 p-8 rounded-xl shadow-lg grid gap-6">
+        <!-- honeypot to deter bots -->
+        <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" />
+
+        <label class="sr-only">Nombre</label>
+        <input id="app-name" name="name" type="text" placeholder="Nombre" class="p-3 rounded-lg border" required />
+
+        <label class="sr-only">Email</label>
+        <input id="app-email" name="email" type="email" placeholder="Email" class="p-3 rounded-lg border" required />
+
+        <label class="sr-only">Teléfono</label>
+        <input id="app-phone" name="phone" type="text" placeholder="Teléfono" class="p-3 rounded-lg border" />
+
+        <label class="sr-only">Mensaje</label>
+        <textarea id="app-msg" name="message" placeholder="Cuéntanos por qué te interesa trabajar con nosotros (adjunta tu CV más abajo si lo deseas)" class="p-3 rounded-lg border h-32"></textarea>
+
+        <label class="text-sm text-gray-600">Adjuntar CV (opcional)</label>
+        <input id="cvInput" name="cv" type="file" accept=".pdf,.doc,.docx" class="p-2 rounded-lg border" />
+        <div id="cv-name" class="text-sm text-gray-500">No hay archivo seleccionado</div>
+
+        <div id="form-message" role="status" aria-live="polite" class="sr-only"></div>
+
+        <div class="flex items-center gap-3">
+          <button id="submitBtn" type="submit" class="bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700">Enviar Postulación</button>
+          <div id="form-error" class="text-sm text-red-600 hidden"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 py-12">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+    <!-- Marca -->
+    <div>
+      <h3 class="text-white text-2xl font-bold mb-4">Metrohogar</h3>
+      <p class="text-gray-400">
+        Casas Prefabricadas Modernas — Diseñadas para Vivir Mejor.
+      </p>
+    </div>
+
+    <!-- Contacto -->
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Contacto</h4>
+
+      <!-- WhatsApp -->
+      <div class="flex items-center space-x-3 mb-3">
+        <svg class="w-6 h-6 text-green-400 fill-current" viewBox="0 0 32 32">
+          <path d="M16.001 2.667c-7.364 0-13.334 5.97-13.334 13.333 0 2.355.616 4.651 1.786 6.676L2.667 29.333l6.808-1.786a13.27 13.27 0 006.526 1.753h.002c7.364 0 13.334-5.97 13.334-13.334 0-3.563-1.389-6.912-3.91-9.435A13.28 13.28 0 0016.001 2.667zm0 24c-2.09 0-4.14-.547-5.938-1.583l-.426-.253-4.042 1.06 1.078-3.952-.276-.41a10.63 10.63 0 01-1.78-5.862c0-5.893 4.795-10.666 10.665-10.666 2.847 0 5.521 1.108 7.54 3.128a10.56 10.56 0 013.126 7.538c0 5.87-4.774 10.666-10.647 10.666zm5.854-8.026c-.32-.16-1.89-.93-2.18-1.037-.292-.107-.504-.16-.715.16-.21.32-.819 1.037-1.003 1.25-.183.213-.367.23-.687.08-.32-.16-1.35-.497-2.572-1.583-1-.89-1.676-1.993-1.87-2.323-.196-.33-.021-.51.148-.67.152-.151.34-.39.51-.584.17-.195.226-.32.34-.53.113-.213.057-.39-.028-.55-.085-.16-.74-1.78-1.01-2.44-.266-.64-.537-.55-.73-.56l-.622-.01c-.214 0-.563.08-.858.4-.295.32-1.13 1.11-1.13 2.71 0 1.6 1.157 3.147 1.32 3.363.162.216 2.29 3.505 5.558 4.77.777.334 1.383.533 1.854.682.778.247 1.49.21 2.05.127.625-.093 1.89-.772 2.16-1.52.267-.75.267-1.393.187-1.527-.08-.133-.293-.213-.613-.373z"/>
+        </svg>
+        <a href="https://wa.me/543513580860" target="_blank" class="hover:text-white transition">
+          351 344 3057
+        </a>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-center space-x-3 mb-3">
+        <svg class="w-6 h-6 text-red-500 fill-current" viewBox="0 0 24 24">
+          <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-1.6 3.25l-6.07 4.55c-.19.14-.51.14-.7 0L5.6 7.25A.75.75 0 016 6h12c.66 0 1.02.78.4 1.25z"/>
+        </svg>
+        <a href="mailto:Metrohogar68@gmail.com" class="hover:text-white transition">
+          Metrohogar68@gmail.com
+        </a>
+      </div>
+
+      <!-- Instagram -->
+      <div class="flex items-center space-x-3 mb-3">
+        <svg class="w-6 h-6 text-pink-400" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm6-2a1 1 0 110 2 1 1 0 010-2z"/>
+        </svg>
+        <a href="https://www.instagram.com/metrohogar.01" target="_blank" class="hover:text-white transition">
+          Instagram
+        </a>
+      </div>
+
+      <!-- Facebook -->
+      <div class="flex items-center space-x-3">
+        <svg class="w-6 h-6 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 10-11.5 9.9v-7h-2v-3h2V9.5a3 3 0 013-3h2.5v3H15a1 1 0 00-1 1V12h3l-.5 3H14v7A10 10 0 0022 12z"/>
+        </svg>
+        <a href="https://www.facebook.com/share/17VW5MmZ3b/" target="_blank" class="hover:text-white transition">
+          Facebook
+        </a>
+      </div>
+    </div>
+
+    <!-- Horarios -->
+    <div>
+      <h3 class="text-white text-lg font-semibold mb-4">Horarios de Atención</h3>
+
+      <!-- Comercial -->
+      <div class="mb-6">
+        <h4 class="font-semibold text-indigo-400 mb-2">Área Comercial</h4>
+        <ul class="space-y-1">
+          <li>✔ Lunes a Viernes: 09:00 a 20:00 hs</li>
+          <li>✔ Sábados: 09:00 a 18:00 hs (home office)</li>
+          <li>✔ Domingos: Sin atención</li>
+        </ul>
+      </div>
+
+      <!-- Administrativa -->
+      <div>
+        <h4 class="font-semibold text-indigo-400 mb-2">Área Administrativa</h4>
+        <ul class="space-y-1">
+          <li>✔ Lunes a Viernes: 09:00 a 17:00 hs</li>
+          <li>✔ Sábados: 10:00 a 13:00 hs</li>
+          <li>✔ Domingos y Feriados: Sin atención administrativa</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="text-center text-gray-500 mt-10 text-sm">
+    © 2025 MetroHogar — Todos los derechos reservados.
+  </p>
+</footer>
+
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="https://wa.me/543513580860" target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center text-3xl animate-bounce">
+   <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+     <path d="M20.52 3.48A11.84 11.84 0 0012 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.98L0 24l6.22-1.63A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.2-3.48-8.52zM12 22c-1.86 0-3.68-.5-5.27-1.45l-.38-.22-3.69.97.99-3.6-.24-.37A9.92 9.92 0 012 12C2 6.49 6.49 2 12 2c2.67 0 5.18 1.04 7.07 2.93A9.87 9.87 0 0122 12c0 5.51-4.49 10-10 10zm5.19-7.47c-.28-.14-1.65-.82-1.9-.91-.25-.09-.43-.14-.6.14-.17.28-.69.91-.85 1.1-.16.19-.31.21-.59.07-.28-.14-1.19-.44-2.27-1.42-.84-.75-1.41-1.68-1.58-1.96-.17-.28-.02-.43.13-.57.13-.13.28-.34.42-.51.14-.17.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.6-1.44-.82-1.98-.22-.53-.44-.46-.6-.47l-.52-.01c-.18 0-.47.07-.72.34-.25.28-.95.93-.95 2.27s.97 2.63 1.1 2.82c.14.19 1.9 3 4.61 4.2 2.71 1.19 2.71.79 3.2.74.49-.05 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32z"/>
+   </svg>
+</a>
+
+
+  <!-- Scripts -->
+
+  <!-- Image Modal -->
+  <div id="image-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-6 bg-black/60 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative max-w-5xl w-full mx-auto bg-transparent rounded-xl shadow-2xl">
+
+      <button id="modal-close" aria-label="Cerrar"
+              class="absolute -top-4 -right-4 bg-white text-gray-800 rounded-full p-2 shadow-lg hover:bg-gray-100 z-50">✕</button>
+
+      <div class="rounded-xl overflow-hidden bg-black shadow-inner relative">
+        <!-- spinner while image loads -->
+        <div id="modal-spinner" class="absolute inset-0 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden z-30">
+          <div class="loader w-12 h-12 border-4 border-transparent border-t-white rounded-full animate-spin"></div>
+        </div>
+        <img id="modal-image" src="" alt="" class="w-full h-[70vh] object-contain bg-black" />
+      </div>
+
+      <div class="mt-3 text-center">
+        <h3 id="modal-title" class="text-white text-lg font-semibold"></h3>
+        <div id="modal-caption" class="mt-1 text-sm text-white/90"></div>
+
+        <div id="modal-actions" class="mt-3 flex items-center gap-3 justify-center">
+          <a id="modal-download" href="#" download
+             class="px-3 py-2 bg-indigo-600 text-white rounded-full text-sm shadow hover:bg-indigo-700">Descargar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+  <!-- Script para modales -->
+<script>
+  function abrirModal(id) {
+    document.getElementById(id).classList.remove('hidden');
+  }
+  function cerrarModal(id) {
+    document.getElementById(id).classList.add('hidden');
+  }
+  document.addEventListener('click', function (e) {
+    const modales = document.querySelectorAll('.modal');
+    modales.forEach(modal => {
+      if (!modal.classList.contains('hidden') && e.target === modal) {
+        modal.classList.add('hidden');
+      }
+    });
+  });
+</script>
+
+</body>
+
+
+</html>
